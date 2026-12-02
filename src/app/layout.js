@@ -1,5 +1,6 @@
 // app/layout.js
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 export default function RootLayout({ children }) {
@@ -8,6 +9,7 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar /> {/* Tüm sayfalarda üst kısımda görünür */}
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
